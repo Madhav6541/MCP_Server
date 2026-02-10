@@ -4,7 +4,7 @@ import requests
 BACKEND_URL = "http://127.0.0.1:8000/consult"
 
 st.set_page_config(page_title="MCP Team", layout="centered")
-st.title("MCP Team — Streamlit UI")
+st.title("Welcome to your Software Engineering team")
 st.write("Enter a request and consult the simulated engineering team.")
 
 query = st.text_area("Request", value="Create a simple Python script to calculate the factorial of a number.", height=150)

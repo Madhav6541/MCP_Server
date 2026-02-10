@@ -59,3 +59,9 @@ Quick troubleshooting
 Security note
 - Do not commit `.env` to version control. Add `.env` to `.gitignore` if it isn't already ignored.
 
+Usage Examples
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
