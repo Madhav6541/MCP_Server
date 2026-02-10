@@ -1,0 +1,6 @@
+.venv/
+*.lock
+.python-version
+.env
+.env.example
+*.pyc
